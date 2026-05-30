@@ -1,0 +1,6 @@
+{
+  "name": "Financial Freedom Simulator",
+  "description": "Simulasi dan kalkulator kebebasan finansial dari dividen investasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
